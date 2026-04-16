@@ -11,6 +11,7 @@ class Blog(Base):
     slug = Column(String(255), unique=True, nullable=False, index=True)
     short_details = Column(Text, nullable=True)
     description = Column(Text, nullable=True)
+    gallery = Column(String(500), nullable=True)
     thumbnail = Column(String(500), nullable=True)
     created_at = Column(DateTime(timezone=True), server_default=func.now())
     updated_at = Column(
